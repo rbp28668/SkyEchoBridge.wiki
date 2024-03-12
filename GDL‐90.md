@@ -19,7 +19,7 @@ As this is a binary protocol there needs to be some form of data link escape.
 
 See 2.2.3. FCS Calculation for details on calculating FCS
 
-Message is then <Message Id>,  <message data> then <FCS>
+Message is then Message Id, message data, FCS
 
 If FCS != received FCS then discard the message, if message ID > 127 then discard the message
 
@@ -27,16 +27,14 @@ If FCS != received FCS then discard the message, if message ID > 127 then discar
 ## Heartbeat
 Message type 1 - Heartbeat
 7 bytes, fixed length.  includes bits for
-GPS valid
-Battery low
-Maintenance required
-Message count for previous second
+* GPS valid
+* Battery low
+* Maintenance required
+* Message count for previous second
 
 
 ## Uplink
-Message type 7  - Uplink
-Has data from ground station
-436 bytes
+Message type 7  - Uplink, Has data from ground station, 436 bytes
 
 ## Ownship Report
 Message type 10 - Ownship Report, Lat / Lon / NIC.   All zero if no GPS, 28 bytes
