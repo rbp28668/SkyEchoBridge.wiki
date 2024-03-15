@@ -1,6 +1,6 @@
 # Contents
 ## Introduction
-### [Basic Operation](Basic-Operation.md)
+### [Basic Operation](Basic-Operation)
 ## Hardware
 ### [GDL90 to Bluetooth](Configuration-bluetooth.md)
 ### [Flarm to S80 - S80 Powered](Configuration-Flarm-S80-Internal.md)
