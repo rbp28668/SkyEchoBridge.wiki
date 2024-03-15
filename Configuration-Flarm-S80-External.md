@@ -1,0 +1,1 @@
+[[/images/flarm_adapter-Flarm-S80-Ext.png|External power]]
