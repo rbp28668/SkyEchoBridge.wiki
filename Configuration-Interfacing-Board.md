@@ -8,6 +8,10 @@ Additionally, the circuit provides a single bit multiplexer to switch the RS-232
 
 [[/images/flarm_adapter-Interfacing.png|Interfacing board]]
 
-The veroboard layou is shown below.  Track cuts are shown by a cross in a circle.  Grey horizontal lines show where the tracks are used.
+The veroboard layout is shown below.  Track cuts are shown by a cross in a circle.  Grey horizontal lines show where the tracks are used.
 
 [[/images/SkyEchoBridge.png|Interfacing board Layout]]
+
+Note that the lines at the top of the board can be used to connect the leads from the flarm (on the left) to the S80 and flarm display (on the right).  The data from the flarm and data to the S80 need to be wired to the correct pins on the board.
+
+ICs are MAX-3232 3.3V TTL to RS-232 converter and 2 74HC00 quad NAND gates.  Transistors used were BC-547 although pretty much any small signal NPN transistor would do.
