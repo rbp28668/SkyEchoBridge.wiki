@@ -12,8 +12,13 @@
 ### [Message Ordering](Message-ordering)
 ## Pi Configuration
 ### [Initial Configuration](Initial-Configuration)
-### [Pi Zero 2 W Serial Ports](Raspberry-Pi-Zero-2-Serial-Ports)
-### [Pi 5 Serial Ports](Raspberry-Pi-5-Serial-Ports
-## [Updating Software](Updating-Software)
 ### [Config.txt](Config.txt)
+### [Building Software](Updating-Software)
+### [Run Software Automatically](Auto-Start-Software)
+### [Reconfiguring Wifi](Reconfigure-Wifi)
+## Serial Port Notes
+### [Pi Zero 2 W Serial Ports](Raspberry-Pi-Zero-2-Serial-Ports)
+### [Pi 5 Serial Ports](Raspberry-Pi-5-Serial-Ports)
+## Misc
+### [Flarm Pinouts](Flarm-Pinouts)
 

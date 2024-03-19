@@ -1,3 +1,9 @@
+# Raspberry Pi 5 Serial Ports
+
+**Note - it's not intended that the SkyEcho2 / FlarmMerge software is run on a Pi5 in the cockpit as the 5 is bulkier and uses more power than the Pi Zero 2W.**  
+
+However, (especially with an attached SSD) the Pi5 makes a a good development and test platform and, with the number of serial ports available makes a good test platform as it can emulate a Flarm device providing serial data,  run the SkyEcho2 / FlarmMerge software,  provide GDL-90 data and finally accept and display serial data as the S80 / Oudie would.
+
 The Raspberry Pi 5 has a number of PL011 UARTS courtesy of the RP1 chip.  These are disabled by default and enabling the uart in raspi-config just gives the normal GPIO pin14/15 uart 0 and /dev/serial0 -> ttyAMA10 as usual.  The documentation on how to enable the others is somewhat light (i.e. read absent) as of March 24.
 
 However, running  pinctrl funcs | grep TXD provides:
