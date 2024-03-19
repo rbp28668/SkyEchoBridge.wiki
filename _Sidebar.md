@@ -3,9 +3,9 @@
 ### [Basic Operation](Basic-Operation)
 ## Hardware
 ### [GDL90 to Bluetooth](Configuration-bluetooth)
+### [Flarm to S80 + 12V Powered](Configuration-Flarm-S80-External)
 ### [Flarm to S80 - S80 Powered](Configuration-Flarm-S80-Internal)
 ### [Interfacing Electronics](Configuration-Interfacing-Board)
-### [Flarm to S80 + 12V Powered](Configuration-Flarm-S80-External)
 ## Protocols
 ### [GDL-90](GDL-90)
 ### [Flarm](Flarm-Messages)
